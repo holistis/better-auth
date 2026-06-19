@@ -57,6 +57,7 @@
     "host-classifier-ssrf-hardening",
     "hungry-drinks-read",
     "i18n-built-in-translations",
+    "id-token-claim-authority",
     "lovely-toes-swim",
     "mcp-oauth-provider-migration",
     "microsoft-client-assertion",

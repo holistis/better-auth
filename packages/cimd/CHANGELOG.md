@@ -1,5 +1,14 @@
 # @better-auth/cimd
 
+## 1.7.0-beta.9
+
+### Patch Changes
+
+- Updated dependencies [[`335cda7`](https://github.com/better-auth/better-auth/commit/335cda702ef8e2aecad4b26a427f16953e3aabd2)]:
+  - @better-auth/oauth-provider@1.7.0-beta.9
+  - better-auth@1.7.0-beta.9
+  - @better-auth/core@1.7.0-beta.9
+
 ## 1.7.0-beta.8
 
 ### Patch Changes
